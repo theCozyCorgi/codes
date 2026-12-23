@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,700;1,300&family=Zeyada&family=Over+the+Rainbow&family=Sacramento&family=Shadows+Into+Light+Two&family=Homemade+Apple&family=Abril+Fatface&family=Bebas+Neue&family=UnifrakturCook:wght@700&family=Playfair+Display:ital,wght@0,500;0,900;1,500;1,900&family=Pirata+One&family=Anton&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,700;1,300&family=Zeyada&family=Over+the+Rainbow&family=Sacramento&family=Shadows+Into+Light+Two&family=Homemade+Apple&family=Abril+Fatface&family=Bebas+Neue&family=UnifrakturCook:wght@700&family=Playfair+Display:ital,wght@0,500;0,900;1,500;1,900&family=Pirata+One&family=Anton&family=Nothing+You+Could+Do&family=Dawning+of+a+New+Day&family=Cedarville+Cursive&display=swap');
 
 @font-face {
   font-family: 'Breathing';
@@ -28,6 +28,221 @@
 @font-face {
   font-family: 'Orchestra Italic';
   src: url('https://thecozycorgi.github.io/fonts/Orchestra Italic.otf') format('opentype');
+}
+
+/* firmas cassandra */
+.cassandra {
+  --mf-grupo: #9b2c2c;
+  --mf: oklch(from var(--mf-grupo) 0.55 min(c, 0.06) h);
+  --mf-claro: oklch(from var(--mf) 0.88 c h);
+  --mf-oscuro: oklch(from var(--mf) 0.22 c h);
+  --blend: normal;
+  width: fit-content;
+  margin: 10px auto;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border: 5px solid var(--mf);
+  background: var(--mf-oscuro);
+  isolation: isolate;
+}
+
+.cassandra>div {
+  width: 250px;
+  height: 150px;
+  background: var(--image) center;
+  background-size: cover;
+  transition: 1s ease-in-out;
+}
+
+.cassandra:before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--mf);
+  opacity: 0;
+  z-index: 1;
+  pointer-events: none;
+  transition: opacity 1s ease-in-out, mix-blend-mode 0s 1s;
+  transition-behavior: allow-discrete;
+}
+
+.cassandra:hover:before {
+  opacity: 1;
+  mix-blend-mode: var(--blend);
+  transition: opacity 1s ease-in-out, mix-blend-mode 0s 0s;
+}
+
+.cassandra span {
+  position: absolute;
+  inset: 0;
+  padding: 0 30px;
+  display: flex;
+  flex-flow: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  hyphens: none;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.cassandra strong {
+  font: 400 7px / 11px Roboto;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-wrap: balance;
+  color: #fff !important;
+  text-shadow: 1px 1px 2px var(--mf-oscuro);
+}
+
+.cassandra em {
+  font-style: normal;
+  font-weight: normal;
+  text-transform: lowercase;
+  line-height: 100%;
+  text-wrap: balance;
+  color: var(--mf-claro) !important;
+  text-shadow: 0 0 6px var(--mf-oscuro);
+}
+
+.cassandra span>* {
+  opacity: 0;
+  transition: .9s ease-in-out;
+}
+
+.cassandra:hover span>* {
+  opacity: 1;
+  transform: none;
+  filter: none;
+}
+
+/* prophet */
+.prophet {
+  --blend: multiply;
+}
+
+.prophet:hover>div {
+  filter: grayscale(1) contrast(1.15) brightness(1.1);
+}
+
+.prophet strong {
+  transform: translateX(-140px);
+}
+
+.prophet em {
+  font-family: 'Nothing You Could Do';
+  font-size: 14px;
+  margin-top: 2px;
+  transform: translateX(140px);
+}
+
+/* embers */
+.embers {
+  --blend: color;
+}
+
+.embers:hover>div {
+  filter: grayscale(1) contrast(1.2) brightness(.5);
+}
+
+.embers:after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, var(--mf) 0%, transparent 60%);
+  opacity: 0;
+  transform: translateY(40%);
+  z-index: 1;
+  pointer-events: none;
+  transition: 1.2s ease-in-out;
+}
+
+.embers:hover:after {
+  opacity: .8;
+  transform: none;
+}
+
+.embers em {
+  font-family: 'Dawning of a New Day';
+  font-size: 20px;
+  transform: translateY(70px);
+}
+
+.embers strong {
+  margin-bottom: 4px;
+  transform: translateY(-70px);
+}
+
+/* silence */
+.silence {
+  --blend: hard-light;
+}
+
+.silence:hover>div {
+  filter: grayscale(1) brightness(.85);
+  transform: scale(1.06);
+}
+
+.silence:after {
+  content: '';
+  position: absolute;
+  inset: 10px;
+  border: 1px solid var(--mf-claro);
+  opacity: 0;
+  transform: scale(1.1);
+  z-index: 1;
+  pointer-events: none;
+  transition: 1s ease-in-out;
+}
+
+.silence:hover:after {
+  opacity: .7;
+  transform: scale(1);
+}
+
+.silence strong {
+  clip-path: inset(0 100% 0 0);
+}
+
+.silence:hover strong {
+  clip-path: inset(0 0 0 0);
+}
+
+.silence em {
+  font-family: 'Cedarville Cursive';
+  font-size: 16px;
+  margin-top: 4px;
+  clip-path: inset(0 0 0 100%);
+  transition: .9s .2s ease-in-out;
+}
+
+.silence:hover em {
+  clip-path: inset(0 0 0 0);
+}
+
+/* ashes */
+.ashes {
+  --blend: soft-light;
+}
+
+.ashes:hover>div {
+  filter: grayscale(1) sepia(.2) brightness(.6) blur(1px);
+}
+
+.ashes strong {
+  filter: blur(6px);
+  transform: translate(-60px, -40px);
+}
+
+.ashes em {
+  font-family: 'Homemade Apple';
+  font-size: 14px;
+  margin-top: 2px;
+  filter: blur(6px);
+  transform: translate(60px, 40px);
 }
 
 /* firmas lovelace */

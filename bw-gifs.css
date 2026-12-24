@@ -877,17 +877,17 @@
   transition: .9s .55s ease-in-out;
 }
 
-/* jupiter */
-.jupiter:hover>div {
+/* firma-jupiter */
+.firma-jupiter:hover>div {
   filter: grayscale(1) blur(2px) brightness(.55);
 }
 
-.jupiter span {
+.firma-jupiter span {
   gap: 4px;
   padding: 0 10px;
 }
 
-.jupiter b {
+.firma-jupiter b {
   font-family: 'Bebas Neue';
   font-weight: normal;
   font-size: 26px;
@@ -898,12 +898,12 @@
   transition: 1.2s ease-in-out;
 }
 
-.jupiter:hover b {
+.firma-jupiter:hover b {
   letter-spacing: 8px;
   margin-right: -8px;
 }
 
-.jupiter strong {
+.firma-jupiter strong {
   font-size: 6px;
   letter-spacing: 3px;
   transition: .9s .5s ease-in-out;

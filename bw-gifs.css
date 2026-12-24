@@ -1712,18 +1712,18 @@
   transition-delay: .5s;
 }
 
-/* contour */
-.contour:hover>div {
+/* veda */
+.veda:hover>div {
   filter: grayscale(.8) contrast(1.1) brightness(.6);
 }
 
-.contour span {
+.veda span {
   padding: 0;
   justify-content: flex-end;
   padding-bottom: 6px;
 }
 
-.contour b {
+.veda b {
   position: relative;
   font: 900 48px / 40px 'Playfair Display';
   text-transform: uppercase;
@@ -1732,7 +1732,7 @@
   transform: translateY(30px);
 }
 
-.contour b:before {
+.veda b:before {
   content: attr(data-nombre);
   position: absolute;
   inset: 0;
@@ -1741,11 +1741,11 @@
   transition: 1s .5s ease-in-out;
 }
 
-.contour:hover b:before {
+.veda:hover b:before {
   transform: translate(-4px, -5px);
 }
 
-.contour strong {
+.veda strong {
   text-wrap: wrap;
   margin-top: 9px;
   font: 400 8px / 10px 'Abril Fatface';

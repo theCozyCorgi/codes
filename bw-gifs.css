@@ -115,7 +115,7 @@
 /* capa de color */
 .abraxas,
 .julius,
-.silence,
+.venus,
 .ashes,
 .daphne,
 .berenike,
@@ -129,7 +129,7 @@
 
 .abraxas>div,
 .julius>div,
-.silence>div,
+.venus>div,
 .ashes>div,
 .daphne>div,
 .berenike>div,
@@ -140,7 +140,7 @@
 
 .abraxas:before,
 .julius:before,
-.silence:before,
+.venus:before,
 .ashes:before,
 .daphne:before,
 .berenike:before,
@@ -159,7 +159,7 @@
 
 .abraxas:hover:before,
 .julius:hover:before,
-.silence:hover:before,
+.venus:hover:before,
 .ashes:hover:before,
 .daphne:hover:before,
 .berenike:hover:before,
@@ -172,7 +172,7 @@
 
 .abraxas strong,
 .julius strong,
-.silence strong,
+.venus strong,
 .ashes strong,
 .daphne strong,
 .berenike strong,
@@ -183,7 +183,7 @@
 
 .abraxas em,
 .julius em,
-.silence em,
+.venus em,
 .ashes em,
 .daphne em,
 .berenike em,
@@ -194,7 +194,7 @@
 
 .abraxas:hover span>*,
 .julius:hover span>*,
-.silence:hover span>*,
+.venus:hover span>*,
 .ashes:hover span>*,
 .daphne:hover span>*,
 .berenike:hover span>*,
@@ -262,17 +262,17 @@
   transform: translateY(-70px);
 }
 
-/* silence */
-.silence {
+/* venus */
+.venus {
   --blend: hard-light;
 }
 
-.silence:hover>div {
+.venus:hover>div {
   filter: grayscale(1) brightness(.85);
   transform: scale(1.06);
 }
 
-.silence:after {
+.venus:after {
   content: '';
   position: absolute;
   inset: 10px;
@@ -284,20 +284,20 @@
   transition: 1s ease-in-out;
 }
 
-.silence:hover:after {
+.venus:hover:after {
   opacity: .7;
   transform: scale(1);
 }
 
-.silence strong {
+.venus strong {
   clip-path: inset(0 100% 0 0);
 }
 
-.silence:hover strong {
+.venus:hover strong {
   clip-path: inset(0 0 0 0);
 }
 
-.silence em {
+.venus em {
   line-height: 100%;
   font-family: 'Cedarville Cursive';
   font-size: 16px;
@@ -306,7 +306,7 @@
   transition: .9s .2s ease-in-out;
 }
 
-.silence:hover em {
+.venus:hover em {
   clip-path: inset(0 0 0 0);
 }
 
@@ -1120,22 +1120,22 @@
   transition: .9s .3s ease-in-out;
 }
 
-/* dialogue */
-.dialogue:hover span>* {
+/* ishwar */
+.ishwar:hover span>* {
   clip-path: inset(0 0 0 0);
 }
 
-.dialogue:hover>div {
+.ishwar:hover>div {
   filter: grayscale(.5) contrast(1.1) brightness(.75);
 }
 
-.dialogue span {
+.ishwar span {
   align-items: stretch;
   gap: 5px;
   padding: 0 16px 0 138px;
 }
 
-.dialogue strong {
+.ishwar strong {
   position: relative;
   padding: 5px 9px;
   border-radius: 9px;
@@ -1148,7 +1148,7 @@
   transform: scale(.3);
 }
 
-.dialogue strong:after {
+.ishwar strong:after {
   content: '';
   position: absolute;
   bottom: -4px;
@@ -1158,7 +1158,7 @@
   clip-path: polygon(0 0, 100% 0, 0 100%);
 }
 
-.dialogue strong:first-child {
+.ishwar strong:first-child {
   align-self: flex-start;
   background: rgba(17, 17, 17, .78);
   border-bottom-left-radius: 0;
@@ -1166,11 +1166,11 @@
   transition: .6s .3s cubic-bezier(.3, 1.4, .5, 1);
 }
 
-.dialogue strong:first-child:after {
+.ishwar strong:first-child:after {
   left: 0;
 }
 
-.dialogue strong:last-child {
+.ishwar strong:last-child {
   align-self: flex-end;
   background: rgba(236, 232, 226, .9);
   color: #2b2724 !important;
@@ -1179,7 +1179,7 @@
   transition: .6s 1.3s cubic-bezier(.3, 1.4, .5, 1);
 }
 
-.dialogue strong:last-child:after {
+.ishwar strong:last-child:after {
   right: 0;
   clip-path: polygon(0 0, 100% 0, 100% 100%);
 }
@@ -1798,16 +1798,16 @@
   transition-delay: .5s;
 }
 
-/* suit */
-.suit span {
+/* asteria */
+.asteria span {
   padding: 0;
 }
 
-.suit:hover>div {
+.asteria:hover>div {
   filter: grayscale(.9) contrast(1.1) brightness(.6);
 }
 
-.suit:after {
+.asteria:after {
   content: '';
   position: absolute;
   inset: 8px;
@@ -1818,12 +1818,12 @@
   pointer-events: none;
 }
 
-.suit:hover:after {
+.asteria:hover:after {
   opacity: 1;
   transform: none;
 }
 
-.suit strong {
+.asteria strong {
   font: 400 6px / 10px Roboto;
   text-wrap: wrap;
   position: absolute;
@@ -1834,21 +1834,21 @@
   transition-delay: .4s;
 }
 
-/* orbit */
-.orbit span {
+/* vasilisa */
+.vasilisa span {
   padding: 0;
 }
 
-.orbit:hover>div {
+.vasilisa:hover>div {
   filter: grayscale(.5) sepia(.15) contrast(1.05) brightness(.6);
 }
 
-.orbit b {
+.vasilisa b {
   font: 400 52px / 40px 'Pirata One';
   transform: scale(.8);
 }
 
-.orbit strong {
+.vasilisa strong {
   font: 400 6px / 10px Roboto;
   text-wrap: wrap;
   position: absolute;
@@ -1858,49 +1858,49 @@
   transition-delay: .4s;
 }
 
-.orbit strong:nth-child(1) {
+.vasilisa strong:nth-child(1) {
   top: 20px;
   transform: translateX(-60px);
 }
 
-.orbit strong:nth-child(2) {
+.vasilisa strong:nth-child(2) {
   right: 52px;
   writing-mode: vertical-rl;
   transform: translateY(-60px);
 }
 
-.orbit strong:nth-child(4) {
+.vasilisa strong:nth-child(4) {
   left: 52px;
   writing-mode: vertical-rl;
   rotate: 180deg;
   transform: translateY(-60px);
 }
 
-.orbit strong:nth-child(5) {
+.vasilisa strong:nth-child(5) {
   bottom: 20px;
   transform: translateX(60px);
 }
 
-/* vesper */
-.vesper:hover>div {
+/* kaoru */
+.kaoru:hover>div {
   filter: grayscale(.7) sepia(.15) contrast(1.05) brightness(.65);
 }
 
-.vesper span {
+.kaoru span {
   padding: 0;
   align-items: flex-end;
   text-align: right;
   padding-right: 13px;
 }
 
-.vesper em {
+.kaoru em {
   color: #fff !important;
   text-shadow: none;
   font: italic 500 25px / 24px 'Playfair Display';
   transform: translateX(60px);
 }
 
-.vesper i {
+.kaoru i {
   color: #fff !important;
   display: flex;
   align-items: center;
@@ -1910,20 +1910,20 @@
   transition-delay: .15s;
 }
 
-.vesper i:before {
+.kaoru i:before {
   content: '';
   width: 44px;
   height: 1px;
   background: #fff;
 }
 
-.vesper b {
+.kaoru b {
   font: 900 24px / 25px 'Playfair Display';
   transform: translateX(60px);
   transition-delay: .3s;
 }
 
-.vesper strong {
+.kaoru strong {
   font: 400 6px / 10px Roboto;
   text-wrap: wrap;
   width: 100px;
@@ -1984,18 +1984,18 @@
   transition-delay: .8s;
 }
 
-/* chorus */
-.chorus:hover>div {
+/* aidan */
+.aidan:hover>div {
   filter: grayscale(.8) contrast(1.1) brightness(.6);
 }
 
-.chorus span {
+.aidan span {
   align-items: stretch;
   justify-content: space-between;
   padding: 15px 18px;
 }
 
-.chorus strong {
+.aidan strong {
   font: 400 6px / 10px Roboto;
   text-wrap: wrap;
   font-size: 7px;
@@ -2006,22 +2006,22 @@
   transition-delay: .3s;
 }
 
-.chorus b {
+.aidan b {
   font: 400 44px / 42px 'Stanley';
   text-transform: lowercase;
   transform: scale(.85);
 }
 
-/* archway */
-.archway span {
+/* thaddeus */
+.thaddeus span {
   padding: 0;
 }
 
-.archway:hover>div {
+.thaddeus:hover>div {
   filter: grayscale(.6) contrast(1.05) brightness(.52);
 }
 
-.archway strong {
+.thaddeus strong {
   font: 400 6px / 10px Roboto;
   text-wrap: wrap;
   position: absolute;
@@ -2030,18 +2030,18 @@
   transition-delay: .5s;
 }
 
-.archway strong:first-child {
+.thaddeus strong:first-child {
   left: 34px;
   rotate: 180deg;
   transform: translateY(-30px);
 }
 
-.archway strong:last-child {
+.thaddeus strong:last-child {
   right: 34px;
   transform: translateY(-30px);
 }
 
-.archway em {
+.thaddeus em {
   color: #fff !important;
   position: absolute;
   top: 50%;
@@ -2053,20 +2053,20 @@
   transition-delay: .7s;
 }
 
-/* axis */
-.axis:hover>div {
+/* gavril */
+.gavril:hover>div {
   filter: grayscale(.7) contrast(1.05) brightness(.6);
 }
 
-.axis span {
+.gavril span {
   padding: 0;
   right: auto;
   left: 18px;
   width: 96px;
 }
 
-.axis span:before,
-.axis span:after {
+.gavril span:before,
+.gavril span:after {
   content: '';
   flex: 1;
   width: 1px;
@@ -2076,28 +2076,28 @@
   transition: .9s ease-in-out;
 }
 
-.axis span:before {
+.gavril span:before {
   margin-bottom: 9px;
 }
 
-.axis span:after {
+.gavril span:after {
   margin-top: 9px;
   transform-origin: bottom;
 }
 
-.axis:hover span:before,
-.axis:hover span:after {
+.gavril:hover span:before,
+.gavril:hover span:after {
   transform: none;
 }
 
-.axis b {
+.gavril b {
   font: 400 34px / 32px 'Groth';
   text-transform: uppercase;
   letter-spacing: 1px;
   transition-delay: .4s;
 }
 
-.axis strong {
+.gavril strong {
   font: 400 6px / 10px Roboto;
   text-wrap: wrap;
   line-height: 9px;

@@ -113,8 +113,8 @@
 }
 
 /* capa de color */
-.prophet,
-.embers,
+.abraxas,
+.julius,
 .silence,
 .ashes,
 .daphne,
@@ -127,8 +127,8 @@
   isolation: isolate;
 }
 
-.prophet>div,
-.embers>div,
+.abraxas>div,
+.julius>div,
 .silence>div,
 .ashes>div,
 .daphne>div,
@@ -138,8 +138,8 @@
   filter: none;
 }
 
-.prophet:before,
-.embers:before,
+.abraxas:before,
+.julius:before,
 .silence:before,
 .ashes:before,
 .daphne:before,
@@ -157,8 +157,8 @@
   transition-behavior: allow-discrete;
 }
 
-.prophet:hover:before,
-.embers:hover:before,
+.abraxas:hover:before,
+.julius:hover:before,
 .silence:hover:before,
 .ashes:hover:before,
 .daphne:hover:before,
@@ -170,8 +170,8 @@
   transition: opacity 1s ease-in-out, mix-blend-mode 0s 0s;
 }
 
-.prophet strong,
-.embers strong,
+.abraxas strong,
+.julius strong,
 .silence strong,
 .ashes strong,
 .daphne strong,
@@ -181,8 +181,8 @@
   text-shadow: 1px 1px 2px var(--mf-oscuro);
 }
 
-.prophet em,
-.embers em,
+.abraxas em,
+.julius em,
 .silence em,
 .ashes em,
 .daphne em,
@@ -192,8 +192,8 @@
   text-shadow: 0 0 6px var(--mf-oscuro);
 }
 
-.prophet:hover span>*,
-.embers:hover span>*,
+.abraxas:hover span>*,
+.julius:hover span>*,
 .silence:hover span>*,
 .ashes:hover span>*,
 .daphne:hover span>*,
@@ -203,20 +203,20 @@
   filter: none;
 }
 
-/* prophet */
-.prophet {
+/* abraxas */
+.abraxas {
   --blend: multiply;
 }
 
-.prophet:hover>div {
+.abraxas:hover>div {
   filter: grayscale(1) contrast(1.15) brightness(1.1);
 }
 
-.prophet strong {
+.abraxas strong {
   transform: translateX(-140px);
 }
 
-.prophet em {
+.abraxas em {
   line-height: 100%;
   font-family: 'Nothing You Could Do';
   font-size: 14px;
@@ -224,16 +224,16 @@
   transform: translateX(140px);
 }
 
-/* embers */
-.embers {
+/* julius */
+.julius {
   --blend: color;
 }
 
-.embers:hover>div {
+.julius:hover>div {
   filter: grayscale(1) contrast(1.2) brightness(.5);
 }
 
-.embers:after {
+.julius:after {
   content: '';
   position: absolute;
   inset: 0;
@@ -245,19 +245,19 @@
   transition: 1.2s ease-in-out;
 }
 
-.embers:hover:after {
+.julius:hover:after {
   opacity: .8;
   transform: none;
 }
 
-.embers em {
+.julius em {
   line-height: 100%;
   font-family: 'Dawning of a New Day';
   font-size: 20px;
   transform: translateY(70px);
 }
 
-.embers strong {
+.julius strong {
   margin-bottom: 4px;
   transform: translateY(-70px);
 }
@@ -588,16 +588,16 @@
   transition: .9s .2s ease-in-out;
 }
 
-/* stack */
-.stack:hover span>* {
+/* firma-alastor */
+.firma-alastor:hover span>* {
   clip-path: inset(0 0 0 0);
 }
 
-.stack:hover>div {
+.firma-alastor:hover>div {
   filter: grayscale(1) contrast(1.15) brightness(.5);
 }
 
-.stack span {
+.firma-alastor span {
   flex-flow: row;
   gap: 8px;
   padding: 0 20px;
@@ -608,7 +608,7 @@
   transition: none;
 }
 
-.stack strong {
+.firma-alastor strong {
   font-size: 6px;
   line-height: 9px;
   text-align: right;
@@ -616,7 +616,7 @@
   transform: translateY(-90px);
 }
 
-.stack b {
+.firma-alastor b {
   text-shadow: 1px 1px 3px rgba(0, 0, 0, .5);
   font-family: 'Abril Fatface';
   font-size: 34px;
@@ -802,23 +802,23 @@
   line-height: 9px;
 }
 
-/* typed */
-.typed:hover span>* {
+/* firma-monthy */
+.firma-monthy:hover span>* {
   clip-path: inset(0 0 0 0);
 }
 
-.typed:hover>div {
+.firma-monthy:hover>div {
   filter: grayscale(.8) sepia(.2) contrast(1.05) brightness(.6);
 }
 
-.typed span {
+.firma-monthy span {
   align-items: flex-start;
   text-align: left;
   gap: 3px;
   padding: 0 0 0 112px;
 }
 
-.typed strong {
+.firma-monthy strong {
   white-space: nowrap;
   font-size: 6px;
   letter-spacing: 2px;
@@ -827,15 +827,15 @@
   transition: clip-path 0s;
 }
 
-.typed:hover strong:nth-of-type(1) {
+.firma-monthy:hover strong:nth-of-type(1) {
   transition: clip-path .6s .3s steps(8);
 }
 
-.typed:hover strong:nth-of-type(2) {
+.firma-monthy:hover strong:nth-of-type(2) {
   transition: clip-path 1.4s 1s steps(19);
 }
 
-.typed em {
+.firma-monthy em {
   font-family: 'Over the Rainbow';
   font-size: 13px;
   line-height: 130%;
@@ -844,17 +844,17 @@
   transition: .9s 2.4s ease-in-out;
 }
 
-/* print */
-.print>div {
+/* firma-thyme */
+.firma-thyme>div {
   transition: 2s ease-in-out;
 }
 
-.print:hover>div {
+.firma-thyme:hover>div {
   filter: grayscale(.7) sepia(.25) contrast(1.05) brightness(.7);
   transform: scale(1.12);
 }
 
-.print span {
+.firma-thyme span {
   flex-flow: row;
   align-items: baseline;
   justify-content: center;
@@ -864,30 +864,30 @@
   padding: 0 20px;
 }
 
-.print em {
+.firma-thyme em {
   font-family: 'Over the Rainbow';
   font-size: 14px;
   transform: translateX(-160px);
   transition: .9s .2s ease-in-out;
 }
 
-.print strong {
+.firma-thyme strong {
   font-size: 6px;
   transform: translateX(-200px);
   transition: .9s .55s ease-in-out;
 }
 
-/* track */
-.track:hover>div {
+/* jupiter */
+.jupiter:hover>div {
   filter: grayscale(1) blur(2px) brightness(.55);
 }
 
-.track span {
+.jupiter span {
   gap: 4px;
   padding: 0 10px;
 }
 
-.track b {
+.jupiter b {
   font-family: 'Bebas Neue';
   font-weight: normal;
   font-size: 26px;
@@ -898,12 +898,12 @@
   transition: 1.2s ease-in-out;
 }
 
-.track:hover b {
+.jupiter:hover b {
   letter-spacing: 8px;
   margin-right: -8px;
 }
 
-.track strong {
+.jupiter strong {
   font-size: 6px;
   letter-spacing: 3px;
   transition: .9s .5s ease-in-out;

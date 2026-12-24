@@ -1754,25 +1754,25 @@
   transition-delay: .8s;
 }
 
-/* ribbon */
-.ribbon:hover>div {
+/* orion */
+.orion:hover>div {
   filter: grayscale(.7) contrast(1.1) brightness(.6);
 }
 
-.ribbon span {
+.orion span {
   align-items: stretch;
   padding: 0 24px;
 }
 
-.ribbon b {
-  font: 400 60px / 54px 'Glinka';
+.orion b {
+  font: 400 54px / 53px 'Glinka';
   text-transform: lowercase;
   text-align-last: justify;
   word-spacing: -.2em;
   transform: translateY(20px);
 }
 
-.ribbon strong {
+.orion strong {
   font: 400 6px / 10px Roboto;
   text-wrap: wrap;
   position: relative;
@@ -1786,13 +1786,13 @@
   text-shadow: none;
 }
 
-.ribbon strong:first-child {
+.orion strong:first-child {
   align-self: flex-start;
   transform: translateX(-60px);
   transition-delay: .3s;
 }
 
-.ribbon strong:last-child {
+.orion strong:last-child {
   align-self: flex-end;
   transform: translateX(60px);
   transition-delay: .5s;

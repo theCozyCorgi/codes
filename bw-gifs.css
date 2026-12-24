@@ -1673,36 +1673,36 @@
   transition-delay: 1.8s;
 }
 
-/* gothic */
-.gothic span {
+/* aiwarin */
+.aiwarin span {
   padding: 0;
 }
 
-.gothic:hover>div {
+.aiwarin:hover>div {
   filter: grayscale(1) contrast(1.15) brightness(.6);
 }
 
-.gothic b {
+.aiwarin b {
   position: absolute;
   font: 700 70px / 60px 'UnifrakturCook';
   text-transform: lowercase;
   writing-mode: vertical-rl;
 }
 
-.gothic b:first-child {
+.aiwarin b:first-child {
   left: 2px;
   bottom: 5px;
   rotate: 180deg;
   transform: translateY(-120px);
 }
 
-.gothic b:last-child {
+.aiwarin b:last-child {
   right: 2px;
   top: 5px;
   transform: translateY(-120px);
 }
 
-.gothic strong {
+.aiwarin strong {
   font: 400 6px / 10px Roboto;
   text-wrap: wrap;
   position: absolute;

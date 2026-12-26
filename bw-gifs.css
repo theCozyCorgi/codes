@@ -1220,30 +1220,30 @@
   transition: clip-path 1.6s .4s ease-in-out;
 }
 
-/* note */
-.note:hover span>* {
+/* lazarus */
+.lazarus:hover span>* {
   clip-path: inset(0 0 0 0);
 }
 
-.note:hover>div {
+.lazarus:hover>div {
   filter: grayscale(1) contrast(1.1) brightness(.65);
 }
 
-.note span {
+.lazarus span {
   align-items: flex-end;
   justify-content: flex-end;
   text-align: right;
   padding: 0 18px 18px 0;
 }
 
-.note strong {
+.lazarus strong {
   font-size: 6px;
   letter-spacing: 2px;
   transform: translateY(20px);
   transition: .8s .1s ease-in-out;
 }
 
-.note em {
+.lazarus em {
   font-family: 'Breathing';
   font-size: 20px;
   line-height: 130%;
@@ -1298,18 +1298,18 @@
   letter-spacing: .5px;
 }
 
-/* search */
-.search:hover>div {
+/* aidan */
+.aidan:hover>div {
   filter: grayscale(.8) contrast(1.05) brightness(.7);
 }
 
-.search span {
+.aidan span {
   justify-content: flex-end;
   gap: 5px;
   padding: 0 0 20px;
 }
 
-.search i {
+.aidan i {
   display: flex;
   align-items: center;
   gap: 6px;
@@ -1322,7 +1322,7 @@
   transform: translateY(12px);
 }
 
-.search u {
+.aidan u {
   box-sizing: content-box;
   position: relative;
   flex: none;
@@ -1332,7 +1332,7 @@
   border-radius: 50%;
 }
 
-.search u:after {
+.aidan u:after {
   content: '';
   position: absolute;
   right: -3px;
@@ -1343,7 +1343,7 @@
   rotate: 45deg;
 }
 
-.search strong {
+.aidan strong {
   white-space: nowrap;
   font-size: 7px;
   text-transform: none;
@@ -1354,12 +1354,12 @@
   transition: clip-path 0s;
 }
 
-.search:hover strong {
+.aidan:hover strong {
   clip-path: inset(0 0 0 0);
   transition: clip-path 1.8s .6s steps(31);
 }
 
-.search b {
+.aidan b {
   font-size: 6px;
   letter-spacing: 2px;
   text-transform: uppercase;
@@ -1881,26 +1881,26 @@
   transform: translateX(60px);
 }
 
-/* kaoru */
-.kaoru:hover>div {
+/* vesper */
+.vesper:hover>div {
   filter: grayscale(.7) sepia(.15) contrast(1.05) brightness(.65);
 }
 
-.kaoru span {
+.vesper span {
   padding: 0;
   align-items: flex-end;
   text-align: right;
   padding-right: 13px;
 }
 
-.kaoru em {
+.vesper em {
   color: #fff !important;
   text-shadow: none;
   font: italic 500 25px / 24px 'Playfair Display';
   transform: translateX(60px);
 }
 
-.kaoru i {
+.vesper i {
   color: #fff !important;
   display: flex;
   align-items: center;
@@ -1910,20 +1910,20 @@
   transition-delay: .15s;
 }
 
-.kaoru i:before {
+.vesper i:before {
   content: '';
   width: 44px;
   height: 1px;
   background: #fff;
 }
 
-.kaoru b {
+.vesper b {
   font: 900 24px / 25px 'Playfair Display';
   transform: translateX(60px);
   transition-delay: .3s;
 }
 
-.kaoru strong {
+.vesper strong {
   font: 400 6px / 10px Roboto;
   text-wrap: wrap;
   width: 100px;
@@ -1984,18 +1984,18 @@
   transition-delay: .8s;
 }
 
-/* aidan */
-.aidan:hover>div {
+/* chorus */
+.chorus:hover>div {
   filter: grayscale(.8) contrast(1.1) brightness(.6);
 }
 
-.aidan span {
+.chorus span {
   align-items: stretch;
   justify-content: space-between;
   padding: 15px 18px;
 }
 
-.aidan strong {
+.chorus strong {
   font: 400 6px / 10px Roboto;
   text-wrap: wrap;
   font-size: 7px;
@@ -2006,7 +2006,7 @@
   transition-delay: .3s;
 }
 
-.aidan b {
+.chorus b {
   font: 400 44px / 42px 'Stanley';
   text-transform: lowercase;
   transform: scale(.85);
@@ -2104,35 +2104,35 @@
   transition-delay: .6s;
 }
 
-/* relic */
-.relic:hover>div {
+/* kaoru */
+.kaoru:hover>div {
   filter: grayscale(.9) contrast(1.1) brightness(.42);
 }
 
-.relic span {
+.kaoru span {
   padding: 0;
   align-items: flex-end;
   padding-right: 18px;
 }
 
-.relic b {
+.kaoru b {
   font: 700 54px / 22px 'UnifrakturCook';
   text-transform: lowercase;
   color: transparent !important;
   -webkit-text-stroke: .8px #fff;
 }
 
-.relic b:first-child {
+.kaoru b:first-child {
   margin-right: 26px;
   transform: translateX(-80px);
 }
 
-.relic b:nth-child(2) {
+.kaoru b:nth-child(2) {
   transform: translateX(80px);
   transition-delay: .2s;
 }
 
-.relic strong {
+.kaoru strong {
   font: 400 6px / 10px Roboto;
   text-wrap: wrap;
   margin-top: 17px;

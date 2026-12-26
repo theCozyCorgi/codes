@@ -302,12 +302,12 @@
   font-family: 'Cedarville Cursive';
   font-size: 16px;
   margin-top: 4px;
-  clip-path: inset(0 0 0 100%);
+  clip-path: inset(-10px -10px -10px calc(100% + 10px));
   transition: .9s .2s ease-in-out;
 }
 
 .venus:hover em {
-  clip-path: inset(0 0 0 0);
+  clip-path: inset(-10px);
 }
 
 /* ashes */
@@ -423,15 +423,17 @@
 }
 
 .pages em {
+  position: relative;
+  z-index: 1;
   font-family: 'Sacramento';
   font-size: 26px;
   margin-bottom: 1px;
-  clip-path: inset(0 0 0 100%);
+  clip-path: inset(-10px -10px -10px calc(100% + 10px));
   transition: .9s .2s ease-in-out;
 }
 
 .pages:hover em {
-  clip-path: inset(0 0 0 0);
+  clip-path: inset(-10px);
 }
 
 .pages strong {
@@ -491,10 +493,6 @@
 }
 
 /* elysia */
-.elysia:hover span>* {
-  clip-path: inset(0 0 0 0);
-}
-
 .elysia:hover>div {
   filter: grayscale(1) contrast(1.1) brightness(.55);
 }
@@ -549,10 +547,6 @@
 }
 
 /* octavia */
-.octavia:hover span>* {
-  clip-path: inset(0 0 0 0);
-}
-
 .octavia:hover>div {
   filter: grayscale(1) contrast(1.2) brightness(.6);
 }
@@ -589,10 +583,6 @@
 }
 
 /* firma-alastor */
-.firma-alastor:hover span>* {
-  clip-path: inset(0 0 0 0);
-}
-
 .firma-alastor:hover>div {
   filter: grayscale(1) contrast(1.15) brightness(.5);
 }
@@ -630,10 +620,6 @@
 }
 
 /* sloane */
-.sloane:hover span>* {
-  clip-path: inset(0 0 0 0);
-}
-
 .sloane>div {
   filter: grayscale(.6) sepia(.35) contrast(1.05) brightness(.7);
 }
@@ -665,10 +651,6 @@
 }
 
 /* owen */
-.owen:hover span>* {
-  clip-path: inset(0 0 0 0);
-}
-
 .owen:hover>div {
   filter: grayscale(.6) contrast(1.15) brightness(.85);
 }
@@ -722,10 +704,6 @@
 }
 
 /* thorald */
-.thorald:hover span>* {
-  clip-path: inset(0 0 0 0);
-}
-
 .thorald:hover>div {
   filter: grayscale(1) contrast(1.1) brightness(.65);
 }
@@ -757,10 +735,6 @@
 }
 
 /* pair */
-.pair:hover span>* {
-  clip-path: inset(0 0 0 0);
-}
-
 .pair:hover>div {
   filter: grayscale(1) contrast(1.1) brightness(.55);
 }
@@ -803,7 +777,7 @@
 }
 
 /* firma-monthy */
-.firma-monthy:hover span>* {
+.firma-monthy:hover strong {
   clip-path: inset(0 0 0 0);
 }
 
@@ -1017,10 +991,6 @@
 }
 
 /* quote */
-.quote:hover span>* {
-  clip-path: inset(0 0 0 0);
-}
-
 .quote:hover>div {
   filter: grayscale(1) contrast(1.1) brightness(.6);
 }
@@ -1050,10 +1020,6 @@
 }
 
 /* basil */
-.basil:hover span>* {
-  clip-path: inset(0 0 0 0);
-}
-
 .basil:hover>div {
   filter: grayscale(1) contrast(1.1) brightness(.6);
 }
@@ -1087,10 +1053,6 @@
 }
 
 /* michael */
-.michael:hover span>* {
-  clip-path: inset(0 0 0 0);
-}
-
 .michael:hover>div {
   filter: grayscale(.7) contrast(1.05) brightness(.7);
 }
@@ -1121,10 +1083,6 @@
 }
 
 /* ishwar */
-.ishwar:hover span>* {
-  clip-path: inset(0 0 0 0);
-}
-
 .ishwar:hover>div {
   filter: grayscale(.5) contrast(1.1) brightness(.75);
 }
@@ -1185,8 +1143,8 @@
 }
 
 /* journal */
-.journal:hover span>* {
-  clip-path: inset(0 0 0 0);
+.journal:hover em {
+  clip-path: inset(-10px);
 }
 
 .journal:hover>div {
@@ -1216,15 +1174,11 @@
   color: #fff !important;
   background: repeating-linear-gradient(transparent 0 15px, rgba(255, 255, 255, .35) 15px 16px);
   opacity: 1;
-  clip-path: inset(0 100% 0 0);
+  clip-path: inset(-10px calc(100% + 10px) -10px -10px);
   transition: clip-path 1.6s .4s ease-in-out;
 }
 
 /* lazarus */
-.lazarus:hover span>* {
-  clip-path: inset(0 0 0 0);
-}
-
 .lazarus:hover>div {
   filter: grayscale(1) contrast(1.1) brightness(.65);
 }
